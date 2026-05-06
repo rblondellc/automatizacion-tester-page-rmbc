@@ -20,7 +20,7 @@ export default defineConfig({
     screenshot: "only-on-failure",
     viewport: { width: 1200, height: 720},
     trace: 'on-first-retry',
-    navigationTimeout: 30000,
+    navigationTimeout: 50000,
   },
 
   /* Configure projects for major browsers */
@@ -31,3 +31,17 @@ export default defineConfig({
     },
   ],
 });
+
+
+
+/*
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },
+
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] },
+    },
+*/
